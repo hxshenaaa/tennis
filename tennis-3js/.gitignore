@@ -1,7 +1,0 @@
-node_modules/
-dist/
-.vite/
-*.log
-*.local
-.DS_Store
-Thumbs.db
